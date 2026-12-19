@@ -3,7 +3,8 @@ name = "fast-zero"
 version = "0.1.0"
 description = ""
 authors = [
-    { name = "Catarina Alexandre", email = capic.2024118isinf0052@aluno.ifpi.edu.br" },
+    { name = "Maria Germina", email = "germinoca07@gmail.com" },
+]
 ]
 readme = "README.md"
 requires-python = ">=3.11"
